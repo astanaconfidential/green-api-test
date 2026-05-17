@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>GREEN-API Тестовое задание</title>
+  <style>
+    body { font-family: Arial; margin: 20px; }
+    .container { display: flex; gap: 20px; }
+    .left { width: 400px; }
+    .right { flex: 1; }
+    input, textarea, button { margin: 8px 0; padding: 10px; width: 100%; }
+    button { background: #4CAF50; color: white; border: none; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>GREEN-API Тестер</h1>
+  
+  <div class="container">
+    <div class="left">
+      <h3>Параметры подключения</h3>
+      <input type="text" id="idInstance" placeholder="idInstance" value="">
+      <input type="text" id="apiToken" placeholder="ApiTokenInstance" value="">
+      
+      <h3>Методы</h3>
+      <button onclick="getSettings()">getSettings</button>
+      <button onclick="getStateInstance()">getStateInstance</button>
+      
+      <h3>Отправить сообщение</h3>
+      <input type="text" id="chatId" placeholder="Номер (например 77771234567@c.us)">
+      <input type="text" id="message" placeholder="Текст сообщения">
+      <button onclick="sendMessage()">sendMessage</button>
+      
+      <h3>Отправить файл</h3>
+      <input type="text" id="fileChatId" placeholder="Номер">
+      <input type="text" id="fileUrl" placeholder="https://...jpg">
+      <button onclick="sendFileByUrl()">sendFileByUrl</button>
+    </div>
+    
+    <div class="right">
+      <h3>Ответ от API</h3>
+      <textarea id="response" readonly rows="20" style="width:100%"></textarea>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
